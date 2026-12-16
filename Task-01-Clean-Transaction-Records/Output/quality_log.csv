@@ -1,0 +1,12 @@
+metric,value
+Input rows,525.0
+Exact duplicate rows removed,25.0
+Rows after duplicate removal,500.0
+Invalid date rows,10.0
+Missing unit_price rows,8.0
+Rows with both date and price issues,1.0
+Rows quarantined,17.0
+Clean output rows,483.0
+Returned rows in clean output,39.0
+Non-returned rows in clean output,444.0
+Total sales amount for non-returned rows,699180.0
