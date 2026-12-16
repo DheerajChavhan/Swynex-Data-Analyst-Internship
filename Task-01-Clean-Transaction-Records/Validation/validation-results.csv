@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All input rows accounted for,525 = 25 duplicates removed + 17 quarantined + 483 clean,PASS,"Notebook output: Expected 525, Accounted for 525"
+T02,Missing or empty input,Empty CSV raises EmptyDataError,EmptyDataError raised,PASS,Notebook output: Expected and observed EmptyDataError
+T03,Constraint violation,Invalid date becomes NaT,invalid-date became NaT,PASS,Notebook output: T03 PASS for input invalid-date
