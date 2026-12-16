@@ -29,13 +29,12 @@ A Python and pandas project that cleans a fictional retail transaction dataset a
 
 ### Explore the project
 
-- 📖 [Project overview and methodology](Task-01-Clean-Transaction-Records/README.md)
-- 📓 [Jupyter Notebook](Task-01-Clean-Transaction-Records/notebooks/01_data_inspection.ipynb)
-- 🧹 [Cleaned transaction data](Task-01-Clean-Transaction-Records/output/retail-sales-clean.csv)
-- 🚧 [Quarantined records](Task-01-Clean-Transaction-Records/output/retail-sales-quarantine.csv)
-- 📋 [Quality log](Task-01-Clean-Transaction-Records/output/quality_log.csv)
+- 📖 [Project overview and methodology](Task-01-Clean-Transaction-Records/)
+- 📓 [Jupyter Notebook](Task-01-Clean-Transaction-Records/Notebooks/01_Data_Inspection.ipynb)
+- 🧹 [Cleaned transaction data](Task-01-Clean-Transaction-Records/Output/retail-sales-clean.csv)
+- 🚧 [Quarantined records](Task-01-Clean-Transaction-Records/Output/retail-sales-quarantine.csv)
+- 📋 [Quality log](Task-01-Clean-Transaction-Records/Output/quality_log.csv)
 - ✅ [Validation results](Task-01-Clean-Transaction-Records/Validation/validation-results.csv)
-
 ## 🧰 Tools
 
 **Python 3.12** · **pandas** · **Jupyter Notebook** · **GitHub**
