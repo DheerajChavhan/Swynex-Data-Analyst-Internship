@@ -6,12 +6,13 @@ A growing collection of data analytics projects completed during my SWYNEX inter
 
 ---
 
-## 🧭 Project roadmap
+## 🧭 Project Roadmap
 
 | Task | Project | Status |
-|:--:|:--|:--:|
-| 01 | [Clean Transaction Records](Task-01-Clean-Transaction-Records/README.md) | ✅ Completed |
-| 02+ | More projects | ⏳ In progress |
+|:---:|:---|:---:|
+| 01 | [🧹 Clean Transaction Records](Task-01-Clean-Transaction-Records/README.md) | ✅ Completed |
+| 02 | [📊 Analyze Sales and Margins](Task-02-Analyze-Sales-and-Margins/README.md) | ✅ Completed |
+| 03+ | More projects | ⏳ Pending |
 
 ## 🛍️ Task 01 · Clean Transaction Records
 
