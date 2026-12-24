@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal transaction,144.96,144.95999999999998,PASS,ORD-0015 gross profit
+T02,Empty dataset,0.0,0.0,PASS,Empty grouping test
+T03,Invalid return flag,1.0,1.0,PASS,Return flag set to 2
